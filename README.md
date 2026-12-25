@@ -2,7 +2,7 @@
 
 **PhotoStudio OS** is an all-in-one desktop software built for Indian wedding & event photography studios — from SD card backup to final album selection, billing, and profit tracking.
 
-🌐 **Website:** [photo-softwear-studio-admin.vercel.app](https://photo-softwear-studio-admin.vercel.app/)  
+🌐 **Website:** [photostudio.ireporterlive.in](https://photostudio.ireporterlive.in/)  
 👨‍💻 **Developer:** Deepak Murape ([deepakmurape.de5.net](https://deepakmurape.de5.net/)) · 📞 +91 94074 64265
 
 ---
