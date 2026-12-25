@@ -11,7 +11,7 @@
 
 | Platform | Status | Download |
 | :--- | :---: | :--- |
-| **Windows (10 / 11 · 64-bit)** | ✅ **Available (v1.0.15)** | [Download Latest `.exe` Setup](https://github.com/dkmurape/koya-photosofwear-release/releases/latest) |
+| **Windows (10 / 11 · 64-bit)** | ✅ **Available (v1.0.16)** | [Download Latest `.exe` Setup](https://github.com/dkmurape/koya-photosofwear-release/releases/latest) |
 | **macOS (Apple Silicon & Intel)** | ⏳ Coming Soon | — |
 | **Linux / Ubuntu (`.AppImage` / `.deb`)** | ⏳ Coming Soon | — |
 | **Android (Studio Companion App)** | ⏳ Coming Soon | — |
@@ -33,6 +33,6 @@
 
 ## Installation (Windows)
 
-1. Download **`PhotoStudio OS_1.0.15_x64-setup.exe`** from the [Latest Release](https://github.com/dkmurape/koya-photosofwear-release/releases/latest).
+1. Download **`PhotoStudio OS_1.0.16_x64-setup.exe`** from the [Latest Release](https://github.com/dkmurape/koya-photosofwear-release/releases/latest).
 2. Double-click the setup file to install and launch **PhotoStudio OS**.
 3. Future updates can be installed directly from **Settings → Software Updates** inside the app.
