@@ -20,7 +20,7 @@
 
 ## Key Features
 
-- **10,00,000+ GB (1 PB+) Free Cloud Storage** + **Virtual Hard Disk** on Windows (`This PC`)
+- **1,00,00,000+ GB (10 PB+) Free Cloud Storage** + **Virtual Hard Disk** on Windows (`This PC`)
 - **WhatsApp Client Galleries** with 4-digit PIN lock & mobile photo/video selection
 - **Dedicated Video Streaming & Download** in the client web gallery
 - **15 Indian & Tribal Album Flipbook Themes** with spread preview
