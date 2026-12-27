@@ -11,7 +11,7 @@
 
 | Platform | Status | Download |
 | :--- | :---: | :--- |
-| **Windows (10 / 11 · 64-bit)** | ✅ **Available (v1.0.23)** | [Download Latest `.exe` Setup](https://github.com/dkmurape/koya-photosofwear-release/releases/latest) |
+| **Windows (10 / 11 · 64-bit)** | ✅ **Available (v1.0.24)** | [Download Latest `.exe` Setup](https://github.com/dkmurape/koya-photosofwear-release/releases/latest) |
 | **macOS (Apple Silicon & Intel)** | ⏳ Coming Soon | — |
 | **Linux / Ubuntu (`.AppImage` / `.deb`)** | ⏳ Coming Soon | — |
 | **Android (Studio Companion App)** | ⏳ Coming Soon | — |
